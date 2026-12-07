@@ -25,6 +25,100 @@ Validate the HTML and CSS code.
 Publish the website in Localhost.
 
 ## PROGRAM :
+```
+calculator.html
+<html>
+    <head>
+        <title>
+            My Calculator
+        </title>
+        <link href="calc.css" rel="stylesheet">
+        <script src="caal.js"></script>
+    </head>
+    <body>
+        <h1>
+            CALCULATOR
+        </h1>
+        <h1>
+            Govarthan.P(26014378)
+        </h1>
+        <div class="wiz">
+            <input type="text" disabled id="a"><br><br>
+            <div class="wizard">
+                <div class="wizzy">
+                    <button onclick="append('1')">1</button>
+                    <button onclick="append('2')">2</button>
+                    <button onclick="append('3')">3</button>
+                    <button onclick="appendoper('+')">+</button><br><br>
+                </div>
+                <div class="wizzy">
+                    <button onclick="append('4')">4</button>
+                    <button onclick="append('5')">5</button>
+                    <button onclick="append('6')">6</button>
+                    <button onclick="appendoper('*')">x</button><br><br>
+                </div>
+                <div class="wizzy">    
+                    <button onclick="append('7')">7</button>
+                    <button onclick="append('8')">8</button>
+                    <button onclick="append('9')">9</button>
+                    <button onclick="appendoper('/')">/</button><br><br>
+                </div>
+                <div class="wizzy"> 
+                    <button onclick="append('0')">0</button>
+                    <button onclick="append('.')">.</button>
+                    <button onclick="Ans()">=</button>
+                    <button onclick="AC()">AC</button><br><br>
+                </div>
+            </div>    
+        </div>    
+    </body>
+</html>
+
+calc.css
+.wiz{
+    border:3px solid black;
+    width:180px;
+    padding: 20px;
+    margin-left:42%;
+    background-color: gray;
+}
+h1{
+    text-align: center;
+}    
+.wizzy{
+    display:flex;
+    justify-content: space-between;
+    padding:15px;
+}
+button{
+    background-color:silver;
+    width:75px;
+}
+#a{
+    padding-left: 14px;
+    padding-bottom:15px;
+}
+
+caal.js
+function append(i)
+{
+    document.getElementById('a').value += i;
+}
+function appendoper(j)
+{
+    document.getElementById('a').value += j;
+}
+function Ans()
+{
+    var z = document.getElementById('a').value;
+    document.getElementById('a').value = eval(z);
+}
+function AC()
+{
+    document.getElementById('a').value = "";
+}
+window.AC = AC;
+```
 
 ## OUTPUT:
 
